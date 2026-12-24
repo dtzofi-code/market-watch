@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מעקב שוק ואירועים</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#14181f;--muted:#5c6675;--line:#e3e6ec;--accent:#1d4ed8;--up:#0f8a4b;--down:#c62828;
+--s1:#8a94a6;--s2:#2e7d32;--s3:#b7791f;--s4:#d9480f;--s5:#c62828}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1116;--card:#171b22;--ink:#e8ebf0;--muted:#9aa4b2;--line:#2a303a;--accent:#7aa2ff;--up:#4cc38a;--down:#ff6b6b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:20px 16px 60px}
+header h1{margin:0;font-size:1.6rem}
+header p{margin:.2rem 0 0;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.mood{display:inline-block;padding:2px 10px;border-radius:99px;border:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+h2{font-size:1.15rem;margin:28px 0 8px}
+.ev h3{margin:0 0 4px;font-size:1.1rem}
+.sev{display:inline-block;min-width:26px;text-align:center;border-radius:6px;color:#fff;font-weight:700;font-size:.85rem;padding:0 6px;margin-inline-start:8px}
+.sev1{background:var(--s1)}.sev2{background:var(--s2)}.sev3{background:var(--s3)}.sev4{background:var(--s4)}.sev5{background:var(--s5)}
+.tags span{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 8px;font-size:.8rem;margin:0 0 4px 4px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.col h4{margin:10px 0 4px;font-size:.95rem}
+.col.win h4{color:var(--up)}.col.lose h4{color:var(--down)}
+.stk{border-top:1px solid var(--line);padding:6px 0;font-size:.92rem}
+.tk{font-weight:700;direction:ltr;unicode-bidi:isolate}
+.pct{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+.up{color:var(--up)}.down{color:var(--down)}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:right;padding:6px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600}
+.src a{color:var(--accent);font-size:.85rem;margin-inline-end:10px}
+footer{color:var(--muted);font-size:.8rem;margin-top:30px}
+a{color:var(--accent)}
+
+.hz{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+@media(max-width:640px){.hz{grid-template-columns:1fr}}
+.hzc{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.9rem}
+.hzc b{display:block}.hzc small{color:var(--muted)}
+.o-חיובי{color:var(--up)}.o-שלילי{color:var(--down)}.o-ניטרלי{color:var(--muted)}
+nav a{margin-inline-end:14px;font-weight:600}
+ul.l{margin:4px 0;padding-inline-start:20px}
+</style>
+</head>
+<body><div class="wrap">
+<header>
+  <h1>🌍 מעקב אירועים ושוק המניות</h1>
+  <nav><a href="../index.html">יומי</a><a href="../weekly.html">סיכום שבועי</a></nav>
+  <p>דוח ליום 24/12/2026 · <span class="mood">מצב שוק: מעורב</span></p>
+</header>
+
+<div class="card"><strong>תקציר:</strong> שווקי המניות העולמיים מגיבים לחדשות מעורבות הכוללות הארכת הפוגת המסחר בין ארה&#34;ב לסין בשישה חודשים והפסקת אש זמנית בין רוסיה לאוקראינה לכבוד חג המולד, לצד ירידות בשוקי האנרגיה בעקבות החלטת טראמפ להימנע מפעולה צבאית מיידית נגד איראן. מנגד, מתחים גיאופוליטיים במזרח התיכון סביב תקיפות החות&#39;ים על תשתיות אנרגיה ואירועי הברחת שבבים בסינגפור ממשיכים להוות מוקדי סיכון בשווקים.</div>
+
+
+<h2>אירועים עיקריים</h2>
+
+<div class="card ev">
+  <h3>הארכת הפוגת הסחר בין ארה&#34;ב לסין בששה חודשים<span class="sev sev3" title="חומרה">3</span></h3>
+  <div class="tags"><span>סחר וסנקציות</span><span>ארה&#34;ב</span><span>סין</span><span>גלובלי</span></div>
+  <p>ארה&#34;ב וסין הסכימו להאריך את הפוגת הסחר ביניהן בחצי שנה נוספת, למרות מתחים מתמשכים סביב מגבלות על ייצוא שבבים.</p>
+  <p><strong>השפעה על השוק:</strong> הפגת אי-הודאות תומכת בסנטימנט החיובי בשווקים ובמניות הטכנולוגיה והייצוא, ומפחיתה חששות קצרי טווח ממלחמת סחר מלאה.</p>
+  <div class="hz">
+  
+    <div class="hzc"><b>טווח קצר <span class="o-חיובי">· חיובי</span></b><small>ימים עד שבועות · <span class="tk">AAPL, NVDA, TSM</span></small><br>הפחתת מתח הסחר מייצרת רגיעה זמנית ותמיכה במחירי המניות הגלובליות סביב חג המולד.</div>
+  
+    <div class="hzc"><b>טווח בינוני <span class="o-ניטרלי">· ניטרלי</span></b><small>חודשים (עד כשנה) · <span class="tk">ASML, AMAT</span></small><br>ההסכם הוא זמני בלבד, וסוגיות הליבה סביב מגבלות טכנולוגיה ושבבים צפויות לחזור לשולחן.</div>
+  
+    <div class="hzc"><b>טווח ארוך <span class="o-שלילי">· שלילי</span></b><small>שנה ומעלה · <span class="tk">MP</span></small><br>מגמת הפיצול הכלכלי ודחיפת שרשראות אספקה עצמאיות (Decoupling) בין ארה&#34;ב לסין ממשיכה להיות מבנית.</div>
+  </div>
+  <div class="grid">
+    <div class="col win"><h4>📈 מנצחות פוטנציאליות</h4>
+      <div class="stk"><span class="tk">NVDA</span> Nvidia Corporation
+        <span class="pct up">+4.4% יום · +14.2% שבוע</span>
+        <br><small>יציבות זמנית בהסכמי הסחר מאפשרת המשך מכירות ללקוחות בינלאומיים. · ביטחון: בינונית</small></div></div>
+    <div class="col lose"><h4>📉 מפסידות פוטנציאליות</h4>
+      <div class="stk"><span class="tk">MP</span> MP Materials
+        <span class="pct down">-1.8% יום</span>
+        <br><small>הפוגת סחר עשויה להפחית זמנית את הדחיפות לאלטרנטיבות מקומיות למחצית נדירות.</small></div></div>
+  </div>
+  <div class="src"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ" rel="noopener">US, China trade truce lends Christmas lift to stocks</a></div>
+</div>
+
+<div class="card ev">
+  <h3>ירידות במחירי הנפט בעקבות התפוגגות החששות מתקיפה באיראן<span class="sev sev3" title="חומרה">3</span></h3>
+  <div class="tags"><span>אנרגיה</span><span>מזרח תיכון</span><span>ארה&#34;ב</span><span>גלובלי</span></div>
+  <p>מחירי הנפט ירדו לאחר שהנשיא הנבחר דונלד טראמפ פסל אפשרות לפעולה צבאית מיידית נגד איראן, למרות תקיפות על מכליות נפט ואיומים אזוריים.</p>
+  <p><strong>השפעה על השוק:</strong> הורדת פרמיית הסיכון הגיאופוליטית באנרגיה מובילה לירידה במחירי הנפט, מה שמיטיב עם סקטורי התעופה והצרכנות אך פוגע בחברות האנרגיה.</p>
+  <div class="hz">
+  
+    <div class="hzc"><b>טווח קצר <span class="o-שלילי">· שלילי</span></b><small>ימים עד שבועות · <span class="tk">XOM, CVX, OXY</span></small><br>הסרת האיום המיידי מורידה את מחירי הנפט ולוחצת את רווחי חברות האנרגיה הגדולות.</div>
+  
+    <div class="hzc"><b>טווח בינוני <span class="o-ניטרלי">· ניטרלי</span></b><small>חודשים (עד כשנה) · <span class="tk">DAL, UAL</span></small><br>מחירי אנרגיה נמוכים יותר תומכים בחברות התעופה וההובלה בטווח הבינוני.</div>
+  
+    <div class="hzc"><b>טווח ארוך <span class="o-חיובי">· חיובי</span></b><small>שנה ומעלה</small><br>התנודתיות המבנית באספקת האנרגיה במזרח התיכון ממשיכה לחייב השקעות בתשתיות חלופיות ובאנרגיה מתחדשת.</div>
+  </div>
+  <div class="grid">
+    <div class="col win"><h4>📈 מנצחות פוטנציאליות</h4>
+      <div class="stk"><span class="tk">DAL</span> Delta Air Lines
+        <span class="pct up">+1.6% יום · +5.3% שבוע</span>
+        <br><small>ירידת מחירי הדלק הסילוני מקטינה את הוצאות התפעול של חברות התעופה. · ביטחון: גבוהה</small></div></div>
+    <div class="col lose"><h4>📉 מפסידות פוטנציאליות</h4>
+      <div class="stk"><span class="tk">XOM</span> Exxon Mobil
+        <span class="pct up">+0.3% יום</span>
+        <br><small>ירידה במחירי הנפט הגולמי פוגעת בהכנסות וברווחיות החברה.</small></div></div>
+  </div>
+  <div class="src"><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw" rel="noopener">Oil falls as Trump rules out immediate Iran action</a></div>
+</div>
+
+<div class="card ev">
+  <h3>הפסקת אש זמנית לחג המולד באוקראינה ומתחים ביטחוניים באירופה<span class="sev sev3" title="חומרה">3</span></h3>
+  <div class="tags"><span>גיאופוליטי</span><span>אוקראינה</span><span>רוסיה</span><span>אירופה</span></div>
+  <p>הפסקת אש בת יומיים לקראת חג המולד נכנסה לתוקף באוקראינה לצד מתקפות מזל&#34;טים ופגיעה בתשתיות, ובמקביל פינלנד יירטה מטרה אווירית לא מזוהה בגבולה.</p>
+  <p><strong>השפעה על השוק:</strong> הפוגה נקודתית שאינה משנה את המגמה המבנית, אך תומכת בסנטימנט באירופה ובסקטור הביטחוני שממשיך להוביל עליות.</p>
+  <div class="hz">
+  
+    <div class="hzc"><b>טווח קצר <span class="o-ניטרלי">· ניטרלי</span></b><small>ימים עד שבועות · <span class="tk">LMT, RTX, ESLT.TA</span></small><br>הפסקת אש קצרה אינה מפחיתה את הצורך המבני של אירופה בהצטיידות ביטחונית.</div>
+  
+    <div class="hzc"><b>טווח בינוני <span class="o-חיובי">· חיובי</span></b><small>חודשים (עד כשנה) · <span class="tk">Rheinmetall, ESLT.TA</span></small><br>תקציבי הביטחון באירופה נותרים גבוהים עקב חוסר היציבות מול רוסיה.</div>
+  
+    <div class="hzc"><b>טווח ארוך <span class="o-חיובי">· חיובי</span></b><small>שנה ומעלה · <span class="tk">PLTR, LMT</span></small><br>טרנספורמציה דיגיטלית של שדות הקרב והשקעות ענק בתשתיות הגנה באירופה ובאוקראינה.</div>
+  </div>
+  <div class="grid">
+    <div class="col win"><h4>📈 מנצחות פוטנציאליות</h4>
+      <div class="stk"><span class="tk">ESLT.TA</span> Elbit Systems
+        <span class="pct down">-1.5% יום · -0.9% שבוע</span>
+        <br><small>ביקוש גבוה מתמשך למערכות הגנה וטכנולוגיות צבאיות בשל חוסר היציבות באירופה. · ביטחון: גבוהה</small></div></div>
+    <div class="col lose"><h4>📉 מפסידות פוטנציאליות</h4>
+      <div class="stk"><span class="tk">AER</span> AerCap Holdings
+        <span class="pct up">+1.3% יום</span>
+        <br><small>סיכונים מבניים מתמשכים לפעילות תעופה ולביטוח נכסים במזרח אירופה.</small></div></div>
+  </div>
+  <div class="src"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5" rel="noopener">Christmas truce takes effect in war-weary Ukraine</a></div>
+</div>
+
+
+
+
+<h2>אזורים</h2>
+<div class="card"><table>
+<tr><th>אזור</th><th>המלצה</th><th>למה</th></tr>
+<tr><td>ארה&#34;ב</td><td>להעדיף</td><td>יציבות כלכלית יחסית, הארכת הפוגת הסחר עם סין ותמיכה סקטוריאלית בטכנולוגיה וביטחון ממשיכים למשוך הון.</td></tr><tr><td>אירופה</td><td>להעדיף</td><td>סקטור הביטחון האירופי רושם ביצועי חסר-תשואה חיוביים על רקע גידול מבני בתקציבי ההגנה למרות אתגרי האנרגיה.</td></tr><tr><td>המזרח התיכון</td><td>להיזהר</td><td>תנודתיות גבוהה במחירי האנרגיה ואיומים מצד גורמים אזוריים על תשתיות יוצרים סיכונים גיאופוליטיים שוטפים.</td></tr>
+</table></div>
+
+
+
+<h2>מצב השוק</h2>
+<div class="card">
+  <p style="font-size:1.05rem"><strong>התאוששות חזקה בשווקים בהובלת S&amp;P 500 ונאסד&#34;ק בעקבות חדשות מאקרו וגיאופוליטיות מעודדות</strong></p>
+  <p><strong>קונטקסט:</strong> השווקים רשמו יום חיובי בולט עם עליות של 0.8% ב-S&amp;P 500 ו-1.1% בנאסד&#34;ק, לצד זינוק שבועי מרשים של כ-5.8% ו-6.7% בהתאמה. המגמה החיובית נתמכת בהארכת הפוגת המסחר בין ארה&#34;ב לסין בשישה חודשים, הפסקת אש זמנית בין רוסיה לאוקראינה לחג המולד, והימנעות מפעולה צבאית באיראן שהובילה לירידה במחירי הנפט ל-80.80 דולר. מנגד, מתחים במזרח התיכון ותשואות אג&#34;ח ממשלתיות גבוהות (תשואת 10Y ברמה של 5.02%) ממשיכים להוות גורם שצריך לקחת בחשבון.</p>
+  <p><strong>ניתוח:</strong> המומנטום השבועי בשוק חזק מאוד, כאשר הנאסד&#34;ק נסחר כעת מעל הממוצע נע 50 היום שלו. מדד הפחד VIX צנח ב-23.5% במהלך השבוע ל-15.59 נקודות, מה שמלמד על רגיעה דרמטית בחששות המשקיעים. למרות זאת, המדדים המרכזיים עדיין נמצאים מרחק מסוים משיאי 52 השבועות (S&amp;P 500 במרחק של -5.6% ונאסד&#34;ק ב--9.3%). הדולר-שקל ירד ב-1.0% ל-3.30 ואילו הזהב עלה ב-1.4% ל-3,667 דולר. ראסל 2000 מציג פיגור יחסי ונסחר במרחק של 12.4% מהשיא השנתי ומתחת לממוצעים הנעים.</p>
+  <p><strong>המלצה:</strong> המלצה: סטנס ניטרלי עד זהיר בשל הקרבה לרמות התנגדות ותשואות אג&#34;ח גבוהות. מומלץ להתמקד בסקטור הטכנולוגיה והנאסד&#34;ק שמובילים את המומנטום, תוך שמירה על משמעת ניהול סיכון במניות קטנות (ראסל 2000) והימנעות מחשיפת יתר לאנרגיה לנוכח הירידה במחירי הנפט.</p>
+  <div class="hz">
+  <div class="hzc"><b>טווח קצר</b>מומנטום חיובי חזק ותמיכה מהודעת הסחר ארה&#34;ב-סין והפגת המתחים הגיאופוליטיים</div><div class="hzc"><b>טווח בינוני</b>בחינת יכולתם של המדדים לפרוץ את הממוצעים הנעים ולצמצם את הפער משיאי 52 השבועות</div><div class="hzc"><b>טווח ארוך</b>מעקב אחר השפעות הריבית הגבוהה ותשואות האג&#34;ח סביב 5% לצד יציבות גיאופוליטית מתמשכת</div></div>
+  <div class="grid">
+    <div class="col"><h4>לעקוב אחרי</h4><ul class="l"><li>רמת 5.02% בתשואת אג&#34;ח 10 שנים בארה&#34;ב</li><li>מדד הפחד VIX סביב רמת 15.5</li><li>מחירי הנפט WTI סביב רמת 80.8 דולר לחבית</li></ul></div>
+    <div class="col"><h4>סיכונים</h4><ul class="l"><li>תשואות אג&#34;ח גבוהות (תשואת 10Y מעל 5%)</li><li>מתחים גיאופוליטיים מתמשכים במזרח התיכון ובסינגפור (שבבים)</li><li>פערים והיעדר השתתפות רוחבית מספקת במניות הקטנות (ראסל 2000)</li></ul></div>
+  </div>
+</div>
+<div class="card"><table>
+<tr><th>מדד/נכס</th><th>מחיר</th><th>יום</th><th>שבוע</th><th>חודש</th><th>מהשיא השנתי</th></tr>
+<tr><td>S&amp;P 500</td><td class="pct">7378.44</td>
+<td class="pct up">+0.8%</td><td class="pct up">+5.8%</td><td class="pct up">+2.0%</td><td class="pct down">-5.6%</td></tr><tr><td>נאסד&#34;ק</td><td class="pct">25028.96</td>
+<td class="pct up">+1.1%</td><td class="pct up">+6.7%</td><td class="pct up">+3.9%</td><td class="pct down">-9.3%</td></tr><tr><td>ראסל 2000</td><td class="pct">2688.78</td>
+<td class="pct up">+0.4%</td><td class="pct up">+3.1%</td><td class="pct up">+0.7%</td><td class="pct down">-12.4%</td></tr><tr><td>ת&#34;א-125</td><td class="pct">4136.76</td>
+<td class="pct up">+0.2%</td><td class="pct down">-0.5%</td><td class="pct up">+11.7%</td><td class="pct down">-7.7%</td></tr><tr><td>VIX (פחד)</td><td class="pct">15.59</td>
+<td class="pct down">-0.6%</td><td class="pct down">-23.5%</td><td class="pct down">-44.9%</td><td class="pct down">-56.6%</td></tr><tr><td>תשואת 10Y ארה&#34;ב</td><td class="pct">5.03</td>
+<td class="pct up">+0.3%</td><td class="pct up">+2.7%</td><td class="pct up">+2.2%</td><td class="pct down">-5.3%</td></tr><tr><td>דולר/שקל</td><td class="pct">3.30</td>
+<td class="pct down">-1.0%</td><td class="pct down">-2.5%</td><td class="pct down">-1.3%</td><td class="pct down">-2.5%</td></tr><tr><td>מדד הדולר</td><td class="pct">106.29</td>
+<td class="pct down">-0.1%</td><td class="pct up">+0.2%</td><td class="pct up">+2.4%</td><td class="pct down">-0.3%</td></tr><tr><td>זהב</td><td class="pct">3667.80</td>
+<td class="pct up">+1.4%</td><td class="pct down">-1.8%</td><td class="pct up">+3.0%</td><td class="pct down">-31.0%</td></tr><tr><td>נפט WTI</td><td class="pct">80.80</td>
+<td class="pct down">-0.6%</td><td class="pct down">-0.9%</td><td class="pct down">-1.5%</td><td class="pct down">-28.5%</td></tr><tr><td>ביטקוין</td><td class="pct">48179.23</td>
+<td class="pct up">+2.5%</td><td class="pct up">+2.4%</td><td class="pct down">-8.7%</td><td class="pct down">-50.3%</td></tr>
+</table></div>
+
+
+<h2>מגמות בעולם שכדאי להכיר</h2>
+<div class="card"><strong>תמונת הסריקה:</strong> השווקים מפגינים התאוששות בעקבות הארכת הפוגת הסחר בין ארה&#34;ב לסין והירגעות מסוימת במתח הגיאופוליטי באיראן. לצד המשך מומנטום חזק בסייבר ובביטחון, נרשמת התעוררות מחודשת (היפוך מגמה) בתחומי תשתית וחומרי גלם נשכחים כמו אורניום, חלל ומתכות נדירות.</div>
+
+<div class="card ev"><h3>אבטחת סייבר <span class="tags"><span>שלב: נמתח יתר</span><span>אופק: ארוך</span><span class="tk">CIBR</span></span></h3>
+  <p><strong>מה זה?</strong> חברות המספקות פתרונות הגנה מפני מתקפות רשת וגניבת מידע דיגיטלי. הגידול באיומים הבינלאומיים והמעבר לענן מחייבים ארגונים להגדיל חומות הגנה ללא קשר למצב הכלכלי.</p>
+  <p><strong>למה עכשיו:</strong> התחום נמצא בשיא כל הזמנים (מרחק 0% מהשיא) עם זינוק של 24.7% בחודש האחרון ותאוצה גבוהה של 29.8, על רקע איומי סייבר גלובליים ודוחות כספיים חזקים.</p>
+  <p class="pct" style="color:var(--muted)">חודש +24.7% · 3 חודשים +14.6% · מול S&P +18.6%</p>
+  <p><strong>איך לשחק:</strong> רכישה מדורגת של קרן CIBR תוך נכונות לספוג תיקון, ולהימנע מכניסה בסכום חד-פעמי ברמות שיא.</p>
+  <p>⚠ תמחור גבוה וסיכון למימוש רווחים טכני קצר טווח לאחר עליות חדות.</p>
+  <div class="stk"><span class="tk">CRWD</span> CrowdStrike Holdings <span class="pct">$257.07</span>
+    <br><small>הסנטימנט החיובי בטכנולוגיה בעקבות הפוגת הסחר תומך בחזרה למובילות הענן; המניה מציגה קונסולידציה בריאה (RSI 43) ומרחק של כ-8% בלבד מהשיא, ללא מתיחת יתר ביחס למתחרות.</small>
+    <br><small>אופק: בינוני · ביטחון: גבוהה · קנייה עד $260.00 · יעד $290.00 · סטופ $236.00</small></div><div class="stk"><span class="tk">AVGO</span> Broadcom Inc. <span class="pct">$399.65</span>
+    <br><small>הארכת הפוגת הסחר בין ארה&#34;ב לסין מסירה עננת אי-ודאות קצרת טווח מיצרניות השבבים ותשתיות הרשת לאבטחה, כשהמניה מראה עוצמה יחסית ועלייה מעל ממוצע 50.</small>
+    <br><small>אופק: קצר · ביטחון: בינוני · קנייה עד $402.00 · יעד $450.00 · סטופ $365.00</small></div>
+</div>
+
+<div class="card ev"><h3>אורניום ואנרגיה גרעינית <span class="tags"><span>שלב: מוקדם</span><span>אופק: בינוני</span><span class="tk">URA</span></span></h3>
+  <p><strong>מה זה?</strong> כרייה וייצור של אורניום המשמש כדלק לתחנות כוח גרעיניות. הביקוש מונע מעבר לאנרגיה נקייה והצורך החיוני בחשמל רציף עבור מרכזי הנתונים של הבינה המלאכותית.</p>
+  <p><strong>למה עכשיו:</strong> נושא שנחלש ממושכות ומראה סימני התהפכות: לאחר צניחה של 25.3% ב-3 חודשים, נרשם זינוק של 7.6% בחודש האחרון עם תאוצה מרשימה של 24.0.</p>
+  <p class="pct" style="color:var(--muted)">חודש +7.6% · 3 חודשים -25.3% · מול S&P -21.3%</p>
+  <p><strong>איך לשחק:</strong> חשיפה מתונה דרך קרן URA שמפזרת סיכונים בין כורות האורניום, תוך ניצול מחיר הנמוך ב-50% מהשיא.</p>
+  <p>⚠ תנודתיות מחירים חדה ורגישות לאירועים רגולטוריים או בטיחותיים בתחום הגרעין.</p>
+  
+</div>
+
+<div class="card ev"><h3>מתכות נדירות <span class="tags"><span>שלב: מוקדם</span><span>אופק: ארוך</span><span class="tk">REMX</span></span></h3>
+  <p><strong>מה זה?</strong> מתכות החיוניות לייצור טכנולוגיות קצה, רכבים חשמליים וציוד ביטחוני מתקדם. השוק נשלט בעיקרו על ידי סין, מה שיוצר תלות גיאופוליטית ורגישות למאבקי סחר.</p>
+  <p><strong>למה עכשיו:</strong> היפוך מגמה נשכח: לאחר נפילה של 45.5% ב-6 חודשים, הסקטור מזנק ב-8.1% בחודש האחרון (תאוצה של 25.8) בעקבות הארכת הפוגת המסחר בין ארה&#34;ב לסין.</p>
+  <p class="pct" style="color:var(--muted)">חודש +8.1% · 3 חודשים -27.3% · מול S&P -23.3%</p>
+  <p><strong>איך לשחק:</strong> השקעה זהירה בפוזיציה קטנה בקרן REMX כרכיב סיכון גבוה בתיק.</p>
+  <p>⚠ תלות מלאה במערכת היחסים המסחרית בין המעצמות ובמדיניות היצוא של סין.</p>
+  <div class="stk"><span class="tk">MP</span> MP Materials Corp. <span class="pct">$40.08</span>
+    <br><small>הסכם הפסקת האש בסחר מקנה יציבות תפעולית, לצד מחזור מסחר חריג (פי 4.7 מהממוצע) המעיד על איסוף מוסדי משמעותי לאחר חציית ממוצע נע 50 כלפי מעלה.</small>
+    <br><small>אופק: בינוני · ביטחון: בינונית · יעד $48.00 · סטופ $36.50</small></div>
+</div>
+
+<div class="card ev"><h3>תעשיית הביטחון העולמית <span class="tags"><span>שלב: באמצע</span><span>אופק: ארוך</span><span class="tk">SHLD</span><span class="tk">ITA</span></span></h3>
+  <p><strong>מה זה?</strong> חברות המפתחות ומייצרות מערכות נשק, טכנולוגיה צבאית ותעופה ביטחונית. המגמה מונעת מגידול מתמיד בתקציבי הביטחון של מדינות המערב לאור מתיחויות גלובליות.</p>
+  <p><strong>למה עכשיו:</strong> קרן SHLD מציגה עליה חזקה של 15.8% בחודש האחרון ותאוצה של 20.2, כשהיא נתמכת מהמשך המתיחות הגיאופוליטית והפסקות אש זמניות בלבד באירופה.</p>
+  <p class="pct" style="color:var(--muted)">חודש +15.8% · 3 חודשים +7.1% · מול S&P +11.1%</p>
+  <p><strong>איך לשחק:</strong> שילוב בין התעשייה האמריקאית (ITA) לביטחון גלובלי (SHLD) בהדרגה בתיק.</p>
+  <p>⚠ שינויים פתאומיים בסדרי העדיפויות התקציביים של ממשלות או הסכמי שלום רחבים.</p>
+  <div class="stk"><span class="tk">LMT</span> Lockheed Martin <span class="pct">$620.56</span>
+    <br><small>למרות הפסקת אש זמנית לחג באוקראינה, המגמה המבנית של הגדלת תקציבי הביטחון במערב נמשכת; המניה מציגה תמחור יציב (RSI 51) ומומנטום חיובי מעל ממוצע 50.</small>
+    <br><small>אופק: ארוך · ביטחון: גבוהה · קנייה עד $625.00 · יעד $670.00 · סטופ $585.00</small></div><div class="stk"><span class="tk">ITA</span> iShares U.S. Aerospace &amp; Defense ETF <small>(קרן סל)</small> <span class="pct">$75.31</span>
+    <br><small>הירידה במחירי הנפט מקלה על עלויות התעופה והייצור, ומאפשרת חשיפה סקטוריאלית מפוזרת לתעשייה הביטחונית ללא סיכון חברה בודדת, ברמת מומנטום מאוזנת.</small>
+    <br><small>אופק: ארוך · ביטחון: גבוהה · קנייה עד $76.00 · יעד $83.00 · סטופ $70.00</small></div>
+</div>
+
+<div class="card ev"><h3>כלכלת הודו <span class="tags"><span>שלב: באמצע</span><span>אופק: ארוך</span><span class="tk">INDA</span></span></h3>
+  <p><strong>מה זה?</strong> השקעה בחברות המובילות בהודו, הנהנות ממפתחות צמיחה דמוגרפיים וממעבר מפעלים מסין. המדינה מהווה מנוע צמיחה אלטרנטיבי חזק בשווקים המתפתחים.</p>
+  <p><strong>למה עכשיו:</strong> הצגת חוזק יחסי גבוה של 13.9 מול מדד S&amp;P 500 ב-3 החודשים האחרונים (תשואה של 9.9%), תוך פער חיובי משמעותי מול שווקים מתפתחים אחרים.</p>
+  <p class="pct" style="color:var(--muted)">חודש +0.2% · 3 חודשים +9.9% · מול S&P +13.9%</p>
+  <p><strong>איך לשחק:</strong> חשיפה לטווח ארוך דרך קרן INDA כחלק מפיזור גיאוגרפי מחוץ לשווקים המסורתיים.</p>
+  <p>⚠ תמחור מקומי גבוה וסיכוני מטבע מול הדולר.</p>
+  <div class="stk"><span class="tk">INDA</span> iShares MSCI India ETF <small>(קרן סל)</small> <span class="pct">$52.26</span>
+    <br><small>הודו היא אחת המוטבות העיקריות מצניחת מחירי הנפט בעולם בשל היותה יבואנית אנרגיה כבדה; הקרן נסחרת מעל ממוצעי 50 ו-200 ברמת RSI נוחה (47) לאחר רגיעה קלה.</small>
+    <br><small>אופק: בינוני · ביטחון: גבוהה · קנייה עד $52.80 · יעד $56.50 · סטופ $49.00</small></div>
+</div>
+
+<div class="card ev"><h3>תעשיית החלל <span class="tags"><span>שלב: מוקדם</span><span>אופק: ארוך</span><span class="tk">UFO</span></span></h3>
+  <p><strong>מה זה?</strong> חברות העוסקות בלוויינים, משגרים, תקשורת מרחבית ותשתיות חלל. תחום צעיר המהווה נדבך מרכזי בביטחון העתידי ובתקשורת העולמית.</p>
+  <p><strong>למה עכשיו:</strong> ניצני היפוך מגמה: זינוק של 11.3% בחודש האחרון ותאוצה של 19.0, לאחר תקופה ארוכה של דשדוש (עדיין 38.4% מתחת לשיא השנתי).</p>
+  <p class="pct" style="color:var(--muted)">חודש +11.3% · 3 חודשים -4.0% · מול S&P +0.0%</p>
+  <p><strong>איך לשחק:</strong> פוזיציה קטנה בקרן UFO למי שמעוניין בהזדמנות עתידנית במחיר מוזל.</p>
+  <p>⚠ חברות צעירות עם סיכון תפעולי גבוה וצרכי הון מסיביים.</p>
+  <div class="stk"><span class="tk">GRMN</span> Garmin Ltd. <span class="pct">$281.40</span>
+    <br><small>חברה איכותית עם חשיפה לניווט ותעופה אזרחית הנהנית מהסנטימנט החיובי בטכנולוגיה, נסחרת במכפילי נוחות סביב ממוצע 50 לאחר תיקון משמעותי (RSI 39 בלבד).</small>
+    <br><small>אופק: בינוני · ביטחון: בינונית · קנייה עד $283.00 · יעד $308.00 · סטופ $262.00</small></div>
+</div>
+
+<div class="card"><strong>מובילים בסריקה:</strong> סייבר (+19% מול S&P) · מכשור רפואי (+16% מול S&P) · חברות חשמל (+15% מול S&P) · הודו (+14% מול S&P) · מוצרי צריכה בסיסיים (+13% מול S&P)
+<br><strong>מפגרים:</strong> נחושת (-25%) · בלוקצ&#39;יין (-27%) · ביטקוין (קרן) (-40%)</div>
+<p style="color:var(--muted);font-size:.85rem">הסריקה אוטומטית ומבוססת על קרני סל רבות; ה-AI מסביר ובוחר, ואינו ייעוץ השקעות.</p>
+
+
+
+<h2>נתוני טיקרים</h2>
+<div class="card"><table>
+<tr><th>נכס</th><th>מחיר</th><th>יום</th><th>שבוע</th></tr>
+<tr><td class="tk">NVDA</td><td class="pct">140.81</td>
+<td class="pct up">+4.4%</td>
+<td class="pct up">+14.2%</td></tr><tr><td class="tk">MP</td><td class="pct">40.08</td>
+<td class="pct down">-1.8%</td>
+<td class="pct up">+23.2%</td></tr><tr><td class="tk">DAL</td><td class="pct">83.6</td>
+<td class="pct up">+1.6%</td>
+<td class="pct up">+5.3%</td></tr><tr><td class="tk">XOM</td><td class="pct">159.18</td>
+<td class="pct up">+0.3%</td>
+<td class="pct up">+8.4%</td></tr><tr><td class="tk">ESLT.TA</td><td class="pct">274500.0</td>
+<td class="pct down">-1.5%</td>
+<td class="pct down">-0.9%</td></tr><tr><td class="tk">AER</td><td class="pct">174.98</td>
+<td class="pct up">+1.3%</td>
+<td class="pct up">+3.4%</td></tr><tr><td class="tk">^GSPC</td><td class="pct">7378.44</td>
+<td class="pct up">+0.8%</td>
+<td class="pct up">+5.8%</td></tr><tr><td class="tk">^IXIC</td><td class="pct">25028.96</td>
+<td class="pct up">+1.1%</td>
+<td class="pct up">+6.7%</td></tr><tr><td class="tk">^TA125.TA</td><td class="pct">4136.76</td>
+<td class="pct up">+0.2%</td>
+<td class="pct down">-0.5%</td></tr><tr><td class="tk">GC=F</td><td class="pct">3667.8</td>
+<td class="pct up">+1.4%</td>
+<td class="pct down">-1.8%</td></tr><tr><td class="tk">CL=F</td><td class="pct">80.77</td>
+<td class="pct down">-0.6%</td>
+<td class="pct down">-0.9%</td></tr><tr><td class="tk">PLTR</td><td class="pct">207.83</td>
+<td class="pct up">+1.0%</td>
+<td class="pct up">+13.6%</td></tr><tr><td class="tk">LMT</td><td class="pct">620.56</td>
+<td class="pct up">+0.9%</td>
+<td class="pct up">+7.3%</td></tr><tr><td class="tk">ELAL.TA</td><td class="pct">2066.0</td>
+<td class="pct down">-1.2%</td>
+<td class="pct down">-3.4%</td></tr>
+</table></div>
+
+
+
+
+<footer>הדוח נוצר אוטומטית באמצעות AI ממקורות חדשות פומביים, ואינו מהווה ייעוץ השקעות או המלצה לקנייה/מכירה. ייתכנו טעויות; בצע בדיקה עצמאית.</footer>
+</div></body></html>
