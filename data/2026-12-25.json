@@ -1,0 +1,944 @@
+{
+  "analysis": {
+    "summary": "השווקים מפגינים סנטימנט מעורב ברקע הפוגת חג המולד: לצד הארכת שביתת הנשק המסחרית בין ארה\"ב לסין בשישה חודשים, ממשל טראמפ מחריף את המגבלות על ייצוא שבבי AI לבייג'ינג. במקביל, מהלכים מבניים באנרגיה (חוזה LNG אמריקאי-אירופי ארוך טווח) ועצמאות במינרלים קריטיים ביפן מעצבים מחדש את שרשראות האספקה העולמיות.",
+    "market_mood": "mixed",
+    "events": [
+      {
+        "title": "החרפת מלחמת השבבים: טראמפ חותם על חוק הגבלת שבבי AI לסין לצד חשיפת רשתות הברחה",
+        "category": "שבבים וטכנולוגיה",
+        "severity": 4,
+        "what_happened": "הנשיא טראמפ הודיע כי יחתום על חקיקה המטילה מגבלות ייצוא נוקשות על שבבי בינה מלאכותית ומחשוב מתקדם לסין, חרף הארכת הסכם אי-ההסלמה המסחרי הכללי בחצי שנה. במקביל, רשויות בסינגפור הגישו כתבי אישום נגד חברות שהבריחו שבבי אנבידיה, ובייג'ינג איימה בצעדי תגובה תקיפים.",
+        "regions": [
+          "ארצות הברית",
+          "סין",
+          "אסיה-פסיפיק",
+          "אירופה"
+        ],
+        "impact": "לחץ ישיר על חברות המוליכים-למחצה שנסמכות על הכנסות מסין, אך חיזוק הדומיננטיות המערבית בטכנולוגיות ליבה ודחיפה למודלי בינה מלאכותית חסכוניים או שבבים תחליפיים.",
+        "horizons": {
+          "short": {
+            "outlook": "שלילי",
+            "when": "ימים עד שבועות",
+            "tickers": [
+              "NVDA",
+              "AMD",
+              "ASML"
+            ],
+            "why": "אי-וודאות מיידית סביב יישום המגבלות והחשש מצעדי תגובה סיניים עלול להעיב על מניות השבבים שנסחרו קרוב לשיאים."
+          },
+          "medium": {
+            "outlook": "חיובי",
+            "when": "חודשים (עד כשנה)",
+            "tickers": [
+              "TSM",
+              "AMAT",
+              "LRCX"
+            ],
+            "why": "ההשקעות המערביות בהקמת מפעלי שבבים מקומיים (רה-שורוטינג) והביקוש ל-AI במערב יפצו על אובדן נתח השוק הסיני."
+          },
+          "long": {
+            "outlook": "חיובי",
+            "when": "שנה ומעלה",
+            "tickers": [
+              "NVDA",
+              "INTC",
+              "TSM"
+            ],
+            "why": "פיצול מבני של האקוסיסטם הטכנולוגי הגלובלי לשני גושים נפרדים יחייב הוצאות קפיטל (Capex) עצומות וכפולות בתשתיות מחשוב מתקדמות."
+          }
+        },
+        "winners": [
+          {
+            "ticker": "TSM",
+            "name": "Taiwan Semiconductor",
+            "reason": "חיוניות קריטית כספקית הבלעדית למערב של שבבי פרימיום בגיבוי אמריקאי",
+            "confidence": "גבוהה"
+          },
+          {
+            "ticker": "INTC",
+            "name": "Intel",
+            "reason": "עשויה ליהנות מסבסוד ותמריצים כאלטרנטיבה לייצור שבבים על אדמת ארה\"ב",
+            "confidence": "בינונית"
+          }
+        ],
+        "losers": [
+          {
+            "ticker": "BABA",
+            "name": "Alibaba",
+            "reason": "חסימת גישה למאיצי AI מתקדמים תפגע ביכולות פיתוח הענן וה-LLM בסין"
+          },
+          {
+            "ticker": "NVDA",
+            "name": "Nvidia",
+            "reason": "חסימה חוקית סופית של גרסאות שבבים ייעודיות לשוק הסיני וחקירות הברחה בערוצי הפצה"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+          },
+          {
+            "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5"
+          },
+          {
+            "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "עסקת ענק באנרגיה: ארה\"ב מתכננת ייצוא גז טבעי נוזלי (LNG) לאירופה ב-45 מיליארד דולר",
+        "category": "אנרגיה",
+        "severity": 3,
+        "what_happened": "ארה\"ב מגבשת תוכנית לאספקת גז טבעי מונזל בהיקף של 45 מיליארד דולר למדינות אירופה בפריסה ל-13 השנים הבאות. ההסכם מבסס את ניתוקה המוחלט של אירופה מהתלות באנרגיה רוסית ומקבע את מעמדה של ארה\"ב כספקית האנרגיה הראשית של היבשת.",
+        "regions": [
+          "ארצות הברית",
+          "אירופה"
+        ],
+        "impact": "הבטחת תזרים מזומנים ארוך טווח למפיקות ויצואניות גז אמריקאיות, ירידה בפרמיית הסיכון האנרגטית של התעשייה האירופית, ודחיפה למסופי הנזלה ותשתיות ימיות.",
+        "horizons": {
+          "short": {
+            "outlook": "חיובי",
+            "when": "ימים עד שבועות",
+            "tickers": [
+              "LNG",
+              "EQT",
+              "XOM"
+            ],
+            "why": "סנטימנט חיובי ליצואניות הגז האמריקאיות ברקע הודעות על חוזים מחייבים וביקוש יציב לחורף."
+          },
+          "medium": {
+            "outlook": "חיובי",
+            "when": "חודשים (עד כשנה)",
+            "tickers": [
+              "LNG",
+              "CVX",
+              "DLEKG.TA"
+            ],
+            "why": "התקדמות באישורי מתקני הנזלה חדשים והשקעות הון בתשתיות ייצוא וגז אזוריות (כולל יציבות מחירי גז במזרח התיכון)."
+          },
+          "long": {
+            "outlook": "חיובי",
+            "when": "שנה ומעלה",
+            "tickers": [
+              "LNG",
+              "EQT",
+              "NWMD.TA"
+            ],
+            "why": "שינוי מבני בלתי הפיך: אירופה נועלת חוזים לעשור קדימה, מה שמקבע את ה-LNG כאנרגיית המעבר העיקרית במקום פחם וגז רוסי בצנרת."
+          }
+        },
+        "winners": [
+          {
+            "ticker": "LNG",
+            "name": "Cheniere Energy",
+            "reason": "מובילת ייצוא ה-LNG מארה\"ב, תהיה הנהנית המרכזית מהרחבת החוזים ארוכי הטווח מול אירופה",
+            "confidence": "גבוהה"
+          },
+          {
+            "ticker": "EQT",
+            "name": "EQT Corporation",
+            "reason": "מפיקת הגז הטבעי הגדולה בארה\"ב, תיהנה מביקוש יציב וממחירים מקומיים נתמכים",
+            "confidence": "בינונית"
+          },
+          {
+            "ticker": "DLEKG.TA",
+            "name": "קבוצת דלק",
+            "reason": "ביקוש גלובלי יציב לגז מחזק את כדאיות ההרחבה של לווייתן ואפשרויות ייצוא LNG אזורי",
+            "confidence": "בינונית"
+          }
+        ],
+        "losers": [
+          {
+            "ticker": "GAZP.ME",
+            "name": "Gazprom",
+            "reason": "אובדן אסטרטגי קבוע של נתח השוק האירופי הרווחי לטובת ספקים טרנס-אטלנטיים"
+          }
+        ],
+        "sources": [
+          {
+            "title": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "מתקפות סייבר מונעות AI ודליפות מידע מסיביות: קוריאה הדרומית וצפון אמריקה בכוננות",
+        "category": "סייבר",
+        "severity": 3,
+        "what_happened": "קוריאה הדרומית דיווחה על פריצת סייבר מתוחכמת מבוססת AI שחשפה פרטי 860,000 נוסעים, חברת ההלוואות האמריקאית Navient חוקרת גניבת 1.1 מיליון רשומות, ובקנדה נרשם זינוק במשיכות מזומן בעקבות התרעת סייבר פיננסית. האירועים ממחישים מעבר למתקפות סייבר מבוזרות ומבוססות מודלים אוטונומיים.",
+        "regions": [
+          "ארצות הברית",
+          "אסיה-פסיפיק",
+          "קנדה"
+        ],
+        "impact": "האצת תקציבי הגנת סייבר במוסדות פיננסיים, חברות תעופה ותשתיות קריטיות, לצד פגיעה במוניטין של חברות המטפלות במידע צרכני רגיש.",
+        "horizons": {
+          "short": {
+            "outlook": "חיובי",
+            "when": "ימים עד שבועות",
+            "tickers": [
+              "CRWD",
+              "PANW",
+              "FTNT"
+            ],
+            "why": "גל כותרות שלילי על פריצות סייבר מוביל מיידית לזרימת כספים לסקטור אבטחת המידע כהשקעה דפנסיבית."
+          },
+          "medium": {
+            "outlook": "חיובי",
+            "when": "חודשים (עד כשנה)",
+            "tickers": [
+              "CHKP",
+              "CYBR"
+            ],
+            "why": "חברות ישדרגו מערכי אבטחת זהויות והגנה מפני התקפות AI אוטונומיות בדוחות התקציב לשנה הקרובה."
+          },
+          "long": {
+            "outlook": "חיובי",
+            "when": "שנה ומעלה",
+            "tickers": [
+              "CRWD",
+              "PANW",
+              "CHKP"
+            ],
+            "why": "אימוץ מבני של ארכיטקטורת Zero Trust ומערכות הגנה מבוססות AI כסטנדרט ציות חובה (Compliance) בעולם הפיננסי והתעופתי."
+          }
+        },
+        "winners": [
+          {
+            "ticker": "CRWD",
+            "name": "CrowdStrike",
+            "reason": "מובילה בהגנת נקודות קצה וזיהוי איומי סייבר מתקדמים בזמן אמת",
+            "confidence": "גבוהה"
+          },
+          {
+            "ticker": "CHKP",
+            "name": "Check Point Software",
+            "reason": "פלטפורמת אבטחה יציבה לחברות פיננסים ותשתיות, הנהנית מגידול בתקציבי אבטחה גלובליים",
+            "confidence": "גבוהה"
+          },
+          {
+            "ticker": "CYBR",
+            "name": "CyberArk",
+            "reason": "פתרונות ניהול הרשאות וזהויות קריטיים למניעת דליפת רשומות מידע רגישות",
+            "confidence": "בינונית"
+          }
+        ],
+        "losers": [
+          {
+            "ticker": "NAVI",
+            "name": "Navient Corporation",
+            "reason": "חקירה רגולטורית והוצאות משפטיות בעקבות גניבת פרטי מעל מיליון לווים",
+            "confidence": "גבוהה"
+          }
+        ],
+        "sources": [
+          {
+            "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5"
+          },
+          {
+            "title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR2hPQlJleVVvSHBPSGprWXJJX2lGUjlmX05CNGlfWW01d0RTdE0xY2pBbTRwUXctLWV2cG8wcFNVMmRBbWF3NWdlZEtXZUU4bXgzdlBZMm1xVGQtb0F2SjdUdFJrWXNDSng4bjNKWGxxRmJ3NHplSjNJUUtsLW9RXzN2ZkhyaDV5ZDhrMU0yN1NQeW9NR3hWVW85Vl9TYUktNTNfNk5EMHI0N09TMVNqQTU1RWlfRW1FN211VUQycjFKc3E0NHc?oc=5"
+          },
+          {
+            "title": "Demand for cash jumps in Canada after cyber-attack warning",
+            "url": "https://news.google.com/rss/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "title": "היערכות יפן לאוטונומיה אסטרטגית: השקעת 2.3 מיליארד דולר במתכות נדירות והגדלת תקציב הביטחון",
+        "category": "סחר וסנקציות",
+        "severity": 3,
+        "what_happened": "ממשלת יפן הכריזה על השקעה של 2.3 מיליארד דולר בכריית מתכות נדירות באזור אי פסיפי מרוחק כדי לצמצם תלות מוחלטת בסין, לצד אישור תשלום שיא של מעל 10 מיליארד דולר לאירוח כוחות צבא ארה\"ב. המהלך מתרחש במקביל לעליית אינפלציה בטוקיו שמגבירה את הסבירות להעלאות ריבית של הבנק המרכזי (BOJ).",
+        "regions": [
+          "אסיה-פסיפיק",
+          "ארצות הברית"
+        ],
+        "impact": "חיזוק מפיקות חומרי גלם קריטיים מחוץ לסין, עלייה בהוצאות הצטיידות ביטחונית באסיה, והתחזקות המטבע היפני (ין) שמשפיעה על מסחר ה-Carry Trade הגלובלי.",
+        "horizons": {
+          "short": {
+            "outlook": "ניטרלי",
+            "when": "ימים עד שבועות",
+            "tickers": [
+              "MP"
+            ],
+            "why": "ההשקעות הן ארוכות טווח, אך מעלות את המודעות לצווארי בקבוק בשרשרת האספקה של רכבים חשמליים וציוד צבאי."
+          },
+          "medium": {
+            "outlook": "חיובי",
+            "when": "חודשים (עד כשנה)",
+            "tickers": [
+              "MP",
+              "LMT"
+            ],
+            "why": "חוזים ממשלתיים ותמריצים דו-צדדיים (ארה\"ב-יפן) לחברות כרייה ואבטחה מערביות כדי לבנות מלאים אסטרטגיים."
+          },
+          "long": {
+            "outlook": "חיובי",
+            "when": "שנה ומעלה",
+            "tickers": [
+              "MP",
+              "ESLT.TA"
+            ],
+            "why": "בנייה מחדש של שרשרת ערך שלמה למינרלים קריטיים ונשק מתקדם בזירה האינדו-פסיפית המאתגרת את המונופול הסיני."
+          }
+        },
+        "winners": [
+          {
+            "ticker": "MP",
+            "name": "MP Materials",
+            "reason": "יצרנית המתכות הנדירות המובילה במערב, הנהנית מפרמיה אסטרטגית וממאמצי ביזור תלות מסין",
+            "confidence": "גבוהה"
+          },
+          {
+            "ticker": "LMT",
+            "name": "Lockheed Martin",
+            "reason": "הגדלת תקציבי ההגנה היפניים ושיתוף הפעולה הצבאי ההדוק עם ארה\"ב מתדלקים הזמנות נשק",
+            "confidence": "בינונית"
+          }
+        ],
+        "losers": [
+          {
+            "ticker": "TM",
+            "name": "Toyota Motor",
+            "reason": "התחזקות הין והעלאות ריבית צפויות ביפן עלולות לפגוע ברווחיות הייצוא של יצרניות הרכב",
+            "confidence": "בינונית"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Japan plans $2.3 billion rare earth push at remote Pacific island",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5"
+          },
+          {
+            "title": "Japan agrees record $10 bln in US troop hosting payment",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5"
+          },
+          {
+            "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "שבריריות הפסקת האש באוקראינה והעברת מערכות נשק אסטרטגיות (S-400)",
+        "category": "גיאופוליטי",
+        "severity": 3,
+        "what_happened": "הפוגת חג המולד בחזית אוקראינה לוותה בהאשמות הדדיות ובתקיפות מקדימות בזפוריז'יה, כאשר החיילים בחזית מגדירים את השקט כזמני בלבד. במקביל, טורקיה מקדמת העברה של מערכות הגנה רוסיות S-400 לאינדונזיה, מהלך שעשוי לשנות את יחסיה הביטחוניים עם נאט\"ו וארה\"ב.",
+        "regions": [
+          "אירופה",
+          "רוסיה",
+          "המזרח התיכון",
+          "אסיה"
+        ],
+        "impact": "המשך שמירה על רמות כוננות ורכש גבוהות במדינות נאט\"ו, ללא סימנים מהותיים לירידה בתקציבי הביטחון הגלובליים חרף דיבורים על משאים ומתנים.",
+        "horizons": {
+          "short": {
+            "outlook": "ניטרלי",
+            "when": "ימים עד שבועות",
+            "tickers": [
+              "ESLT.TA",
+              "LMT",
+              "RTX"
+            ],
+            "why": "השווקים מתמחרים הפוגות עונתיות אך מבינים כי תקיפות הדדיות נמשכות ולא מדובר בהסכם קבע."
+          },
+          "medium": {
+            "outlook": "חיובי",
+            "when": "חודשים (עד כשנה)",
+            "tickers": [
+              "ESLT.TA",
+              "ARYT.TA",
+              "RHM.DE"
+            ],
+            "why": "חידוש מלאי חימוש וציוד יירוט באירופה ובישראל ימשיך להזין את צבר ההזמנות של התעשיות הביטחוניות."
+          },
+          "long": {
+            "outlook": "חיובי",
+            "when": "שנה ומעלה",
+            "tickers": [
+              "ESLT.TA",
+              "NOC",
+              "LMT"
+            ],
+            "why": "התחייבות רב-שנתית של מדינות מערביות לעמידה ברף 2%-3% מהתמ\"ג עבור תקציבי ביטחון מייצרת אופק הזמנות יציב לעשור קדימה."
+          }
+        },
+        "winners": [
+          {
+            "ticker": "ESLT.TA",
+            "name": "אלביט מערכות",
+            "reason": "ביקוש שיא למערכות מל\"טים, הגנה אווירית, חימוש מדויק ואלקטרו-אופטיקה באירופה ובשוק המקומי",
+            "confidence": "גבוהה"
+          },
+          {
+            "ticker": "RTX",
+            "name": "RTX Corporation",
+            "reason": "יצרנית סוללות הפטריוט וטילי יירוט, מרכזית במערך ההגנה האווירית האירופי",
+            "confidence": "בינונית"
+          }
+        ],
+        "losers": [
+          {
+            "ticker": "LHA.DE",
+            "name": "Lufthansa",
+            "reason": "המשך סגירת נתיבי טיסה מזרחיים ומתיחות ביטחונית מרחבית שמייקרים מסלולים ודלק",
+            "confidence": "נמוכה"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5"
+          },
+          {
+            "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5"
+          }
+        ]
+      }
+    ],
+    "regions_to_watch": [
+      {
+        "region": "ארצות הברית",
+        "stance": "להעדיף",
+        "why": "עוצמה מתמשכת במגה-קאפס, מעמד בכיר בייצוא אנרגיה (LNG) ודחיפה ממשלתית לייצור טכנולוגי מקומי."
+      },
+      {
+        "region": "סין",
+        "stance": "להיזהר",
+        "why": "החרפת המגבלות על מאיצי AI וציוד שבבים תפגע במנועי הצמיחה של חברות הטכנולוגיה, למרות ניסיונות תמרוץ כלכליים."
+      },
+      {
+        "region": "יפן",
+        "stance": "ניטרלי",
+        "why": "התגברות האינפלציה בטוקיו מקדמת העלאת ריבית שתחזק את הין ותלחץ על היצואניות, חרף השקעות ענק בתשתיות ביטחון ומשאבים."
+      },
+      {
+        "region": "ישראל",
+        "stance": "להעדיף",
+        "why": "ביקושי שיא גלובליים למוצרי התעשייה הביטחונית (אלביט) ורווחיות יציבה של הבנקים (התייעלות מואצת בפועלים)."
+      }
+    ],
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": 7430.93017578125,
+        "d1": 0.7,
+        "w1": 3.3,
+        "m1": 3.2,
+        "from_52w_high": -5.0,
+        "vs_ma50": 0.3,
+        "vs_ma200": 0.5
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "נאסד\"ק",
+        "price": 25187.150390625,
+        "d1": 0.6,
+        "w1": 3.1,
+        "m1": 6.1,
+        "from_52w_high": -8.7,
+        "vs_ma50": 1.3,
+        "vs_ma200": -0.5
+      },
+      {
+        "symbol": "^RUT",
+        "name": "ראסל 2000",
+        "price": 2701.39990234375,
+        "d1": 0.5,
+        "w1": 1.3,
+        "m1": 0.6,
+        "from_52w_high": -12.0,
+        "vs_ma50": -1.4,
+        "vs_ma200": -4.2
+      },
+      {
+        "symbol": "^TA125.TA",
+        "name": "ת\"א-125",
+        "price": 4144.7998046875,
+        "d1": -0.5,
+        "w1": -0.5,
+        "m1": 8.8,
+        "from_52w_high": -7.5,
+        "vs_ma50": 3.9,
+        "vs_ma200": 0.7
+      },
+      {
+        "symbol": "^VIX",
+        "name": "VIX (פחד)",
+        "price": 14.819999694824219,
+        "d1": -5.5,
+        "w1": -27.3,
+        "m1": -47.6,
+        "from_52w_high": -58.7,
+        "vs_ma50": -30.6,
+        "vs_ma200": -20.5
+      },
+      {
+        "symbol": "^TNX",
+        "name": "תשואת 10Y ארה\"ב",
+        "price": 5.0279998779296875,
+        "d1": 0.0,
+        "w1": 1.1,
+        "m1": 2.5,
+        "from_52w_high": -5.3,
+        "vs_ma50": 0.8,
+        "vs_ma200": 6.9
+      },
+      {
+        "symbol": "ILS=X",
+        "name": "דולר/שקל",
+        "price": 3.2732698917388916,
+        "d1": -1.0,
+        "w1": -1.8,
+        "m1": -3.1,
+        "from_52w_high": -3.4,
+        "vs_ma50": 1.2,
+        "vs_ma200": 7.0
+      },
+      {
+        "symbol": "DX-Y.NYB",
+        "name": "מדד הדולר",
+        "price": 106.05999755859375,
+        "d1": -0.3,
+        "w1": 0.0,
+        "m1": 2.2,
+        "from_52w_high": -0.5,
+        "vs_ma50": 2.3,
+        "vs_ma200": 5.2
+      },
+      {
+        "symbol": "GC=F",
+        "name": "זהב",
+        "price": 3646.699951171875,
+        "d1": 0.8,
+        "w1": -2.4,
+        "m1": 2.4,
+        "from_52w_high": -31.4,
+        "vs_ma50": -5.3,
+        "vs_ma200": -14.8
+      },
+      {
+        "symbol": "CL=F",
+        "name": "נפט WTI",
+        "price": 80.93000030517578,
+        "d1": -0.4,
+        "w1": -0.7,
+        "m1": -1.4,
+        "from_52w_high": -28.3,
+        "vs_ma50": -8.4,
+        "vs_ma200": -9.6
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "ביטקוין",
+        "price": 50470.55078125,
+        "d1": 2.6,
+        "w1": 8.8,
+        "m1": 11.3,
+        "from_52w_high": -47.9,
+        "vs_ma50": -10.9,
+        "vs_ma200": -26.3
+      }
+    ],
+    "market_state": {
+      "headline": "עליות שערים וצניחה חדה ב-VIX לצד תשואות אג\"ח מעל 5% והחרפת מגבלות השבבים על סין",
+      "context": "המדדים המובילים בוול סטריט ננעלו בעליות יומיות מתונות (S&P 500 עלה ב-0.7%, נאסד\"ק ב-0.6%) על רקע שביתת נשק מסחרית בת חצי שנה בין ארה\"ב לסין והפוגת החגים. במקביל, ממשל טראמפ חתם על הגבלות ייצוא חדשות של שבבי AI לסין, גורם המעיב על ענף הטכנולוגיה למרות עליות סוף השבוע. בזירה הגיאופוליטית והריאלית נרשמו תמורות ארוכות טווח בשרשראות האספקה, עם עסקת ענק של 45 מיליארד דולר לייצוא LNG אמריקאי לאירופה והשקעה יפנית במינרלים קריטיים.",
+      "analysis": "המומנטום השבועי בשוק המניות נותר חיובי, כאשר ה-S&P 500 והנאסד\"ק עלו ב-3.3% ו-3.1% בהתאמה ונסחרים מעל ממוצע 50 יום. מנגד, רוחב השוק מפגר: מדד הראסל 2000 רחוק 12.0% משיאו השנתי ונמצא 1.4% מתחת לממוצע 50 יום, עדות לרגישות החברות הקטנות לסביבת הריבית. מדד הפחד (VIX) צלל ב-27.3% השבוע וב-47.6% בחודש האחרון לרמה של 14.82 נקודות, המצביעה על שאננות גוברת. זאת בעוד תשואת אג\"ח ארה\"ב ל-10 שנים נותרת גבוהה על 5.03% (עלייה של 6.9% מעל ממוצע 200 יום) ומדד הדולר עומד על 106.06 (במרחק 0.5% בלבד משיאו השנתי), נתונים המציבים תקרת זכוכית להתרחבות מכפילים.",
+      "recommendation": "סטנס כללי: ניטרלי עד זהיר. מומלץ לממש רווחים טקטיים במניות מומנטום טכנולוגיות החשופות לסיכוני סחר ושבבים, להפחית חשיפה למניות קטנות (ראסל 2000) עקב עלויות המימון של תשואת 10Y מעל 5%, ולהפנות הון לסקטורי תשתיות, אנרגיה (LNG) וביטחון. מומלץ לנצל את רמת ה-VIX הנמוכה (14.82) לרכישת הגנות על התיק.",
+      "by_horizon": {
+        "short": "טקטי-חיובי זהיר; המומנטום נתמך בעונתיות חיובית וצניחה בתנודתיות, אך פגיע להפתעות בשל VIX נמוך (14.82).",
+        "medium": "ניטרלי; תשואת 10Y מעל 5.03% ומדד דולר חזק (106.06) יקשו על שבירת שיאים ללא שיפור נוסף ברווחיות או הקלה מוניטרית.",
+        "long": "חיובי בררני; יתרון מובהק לחברות תשתית אנרגיה, מינרלים אסטרטגיים ואבטחת סייבר המוטמעות בשרשראות האספקה העולמיות החדשות."
+      },
+      "levels_to_watch": [
+        "תשואת אג\"ח ממשלת ארה\"ב ל-10 שנים סביב רמת 5.03% – פריצה מעלה תכביד על השוק",
+        "מדד S&P 500 במרחק של 5.0% מהשיא השנתי (7,430.93 נקודות)",
+        "מדד הדולר DXY ברמת 106.06 – בדיקת השיא השנתי במרחק 0.5%",
+        "מדד ה-VIX ברמת 14.82 נקודות – בחינת תמיכה ויציבות הסנטימנט"
+      ],
+      "risks": [
+        "שהייה ממושכת של תשואת אג\"ח ארה\"ב ל-10 שנים מעל 5% העלולה לגרור תיקון במניות צמיחה ומניות קטנות",
+        "הסלמה מחודשת במלחמת הסחר והחרפת מגבלות שבבי AI מול סין",
+        "שאננות יתר בשוק המשתקפת בקריסת ה-VIX ב-27.3% בשבוע לרמה של 14.82",
+        "התלקחות ביטחונית וסייבר ברקע שבריריות הפסקת האש באוקראינה ואיומי סייבר מונעי AI"
+      ]
+    },
+    "trends": {
+      "summary": "סריקת השוק מראה מגמה מעורבת, כאשר לצד החרפת הגבלות הסחר בשבבים מול סין, נרשמת תאוצה חדה בסקטורי הסייבר, הביטחון והאנרגיה. אירועים גיאופוליטיים ועסקאות ענק בתחומי הגז הטבעי (LNG) והמתכות הקריטיות מציפים הזדמנויות בנושאים מתפתחים ובתחומי תפנית מעניינים.",
+      "leaders": [
+        {
+          "ticker": "CIBR",
+          "name": "סייבר",
+          "m1": 26.4,
+          "m3": 18.1,
+          "rel3": 21.8
+        },
+        {
+          "ticker": "IHI",
+          "name": "מכשור רפואי",
+          "m1": 0.4,
+          "m3": 11.9,
+          "rel3": 15.6
+        },
+        {
+          "ticker": "XLU",
+          "name": "חברות חשמל",
+          "m1": 1.5,
+          "m3": 11.5,
+          "rel3": 15.2
+        },
+        {
+          "ticker": "XLRE",
+          "name": "נדל\"ן",
+          "m1": 4.9,
+          "m3": 9.7,
+          "rel3": 13.4
+        },
+        {
+          "ticker": "XLP",
+          "name": "מוצרי צריכה בסיסיים",
+          "m1": -2.1,
+          "m3": 9.6,
+          "rel3": 13.3
+        }
+      ],
+      "laggards": [
+        {
+          "ticker": "BLOK",
+          "name": "בלוקצ'יין",
+          "m1": 5.0,
+          "m3": -28.9,
+          "rel3": -25.2
+        },
+        {
+          "ticker": "COPX",
+          "name": "נחושת",
+          "m1": 6.4,
+          "m3": -29.4,
+          "rel3": -25.7
+        },
+        {
+          "ticker": "IBIT",
+          "name": "ביטקוין (קרן)",
+          "m1": -16.8,
+          "m3": -40.9,
+          "rel3": -37.2
+        }
+      ],
+      "themes": [
+        {
+          "name": "הגנת סייבר",
+          "etfs": [
+            "CIBR"
+          ],
+          "stage": "נמתח יתר",
+          "explain": "חברות המספקות פתרונות הגנה על מידע, תרחישי ענן ותשתיות מפני מתקפות אינטרנט. הביקוש מונע מהתרחבות מתקפות מונעות בינה מלאכותית ודרישות רגולטוריות מחמירות.",
+          "why_now": "הקרן רשמה זינוק חודשי של 26.4%+ ותאוצה של 30.5, ונמצאת בשיא 52 שבועות. המגמה מתחזקת ברקע הדיווחים על מתקפות סייבר מונעות AI ודליפות מידע מסיביות בעולם.",
+          "risk": "תמחור גבוה וסיכון לתיקון טכני חד לאחר גל עליות מהיר.",
+          "horizon": "ארוך",
+          "how_to_play": "השקעה מפוזרת דרך קרן הסל CIBR, תוך זהירות מרכישה בשיא והמתנה למימוש מקומי.",
+          "picks": [
+            {
+              "ticker": "CRWD",
+              "name": "CrowdStrike Holdings Inc",
+              "type": "stock",
+              "price": 259.64,
+              "d1": 1.0,
+              "w1": 7.7,
+              "m1": 23.1,
+              "from_52w_high": -6.9,
+              "thesis": "העלייה במתקפות סייבר מונעות AI מעלה את הביקוש המוסדי לפתרונות הגנה מתקדמים. מניית CRWD נסחרת בהנחה קלה מהשיא בניגוד למומנטום הקיצוני של סקטורים אחרים, מה שמעניק נקודת כניסה נוחה יחסית.",
+              "horizon": "בינוני",
+              "conviction": "בינונית",
+              "risk": "פגיעה רוחבית בסנטימנט הטכנולוגיה במקרה של החמרת רגולציית סחר.",
+              "buy_below": 260.0,
+              "target": 300.0,
+              "stop": 235.0
+            }
+          ],
+          "stats": {
+            "m1": 26.4,
+            "m3": 18.1,
+            "rel3": 21.8,
+            "from_52w_high": 0.0
+          }
+        },
+        {
+          "name": "אווירונוטיקה וביטחון עולמי",
+          "etfs": [
+            "SHLD",
+            "ITA"
+          ],
+          "stage": "באמצע",
+          "explain": "תעשייה העוסקת בפיתוח וייצור מערכות נשק, מטוסים צבאיים וציוד ביטחוני. התחום נהנה מעלייה מתמדת בתקציבי הביטחון של מדינות נאט\"ו ואסיה.",
+          "why_now": "קרן SHLD עלתה ב-15.0% בחודש האחרון (תאוצה 18.5) ו-ITA ב-11.5%. המגמה נתמכת בהחלטת יפן להגדיל את תקציב הביטחון ובמתיחות הגיאופוליטית המתמשכת.",
+          "risk": "שינויים פוליטיים בתקציבי מדינות או הסכמי שלום מפתיעים שיפחיתו את ההצטיידות.",
+          "horizon": "בינוני",
+          "how_to_play": "השקעה דרך קרנות סל סקטוריאליות כמו SHLD או ITA המפזרות חשיפה בין חברות ביטחוניות מובילות.",
+          "picks": [
+            {
+              "ticker": "LMT",
+              "name": "Lockheed Martin Corp",
+              "type": "stock",
+              "price": 624.79,
+              "d1": 0.7,
+              "w1": 7.2,
+              "m1": 7.1,
+              "from_52w_high": -5.9,
+              "thesis": "שבריריות הפסקת האש באוקראינה והגידול בתקציבי הביטחון של נאט\"ו תומכים בחברות הביטחון המסורתיות. LMT מציגה יציבות ורמות RSI מאוזנות בניגוד למניות הביטחון המנופחות יותר.",
+              "horizon": "ארוך",
+              "conviction": "גבוהה",
+              "risk": "עיכובים בתקציבי הרכש הממשלתיים בארה\"ב.",
+              "buy_below": 625.0,
+              "target": 680.0,
+              "stop": 590.0
+            }
+          ],
+          "stats": {
+            "m1": 15.0,
+            "m3": 8.0,
+            "rel3": 11.7,
+            "from_52w_high": -14.7
+          }
+        },
+        {
+          "name": "מתכות נדירות (מתאושש)",
+          "etfs": [
+            "REMX"
+          ],
+          "stage": "מוקדם",
+          "explain": "חברות הכורות ומעבדות מינרלים קריטיים הנדרשים לייצור סוללות, אלקטרוניקה מתקדמת וציוד צבאי. זהו משאב אסטרטגי המרוכז ברובו בסין.",
+          "why_now": "נושא נשכח שמתהפך: לאחר נפילה של 27.5%- ב-3 חודשים, הקרן מציגה תאוצה חדה של 29.6 ועליה חודשית של 10.6%. הרקע הוא השקעה יפנית של 2.3 מיליארד דולר לעצמאות במינרלים.",
+          "risk": "תנודתיות גבוהה במחירי הסחורות ותלות בהגבלות ייצוא ורגולציה.",
+          "horizon": "ארוך",
+          "how_to_play": "כניסה הדרגתית בקרן REMX תוך שמירה על גודל פוזיציה זהיר בשל התנודתיות.",
+          "picks": [
+            {
+              "ticker": "MP",
+              "name": "MP Materials Corp",
+              "type": "stock",
+              "price": 41.56,
+              "d1": 3.7,
+              "w1": 25.2,
+              "m1": 15.7,
+              "from_52w_high": -42.8,
+              "thesis": "היערכות יפן ומדינות המערב לאוטונומיה אסטרטגית מיצרניות אסייתיות מתבטאת בזרם הון למתכות נדירות. MP מציגה עוצמה מרשימה השבוע ומחזור מסחר גבוה התומך בהמשך מומנטום ההתאוששות.",
+              "horizon": "בינוני",
+              "conviction": "בינונית",
+              "risk": "תנודתיות חדה במחירי חומרי הגלם והמתכות בעולם.",
+              "buy_below": 41.5,
+              "target": 50.0,
+              "stop": 37.0
+            }
+          ],
+          "stats": {
+            "m1": 10.6,
+            "m3": -27.5,
+            "rel3": -23.8,
+            "from_52w_high": -55.9
+          }
+        },
+        {
+          "name": "תעשיית החלל",
+          "etfs": [
+            "UFO"
+          ],
+          "stage": "מוקדם",
+          "explain": "חברות העוסקות בלוויינים, משגרים, תקשורת חללית וטכנולוגיות ניווט. זהו תחום נישתי הצומח לצד התרחבות השימושים האזרחיים והביטחוניים בחלל.",
+          "why_now": "הציגה זינוק חודשי של 12.8% ותאוצה של 21.5, למרות שעדיין רחוקה 38.6% משיא שנתי, מה שמעיד על התעוררות ראשונית בתחום מעבר לטכנולוגיה המוכרת.",
+          "risk": "עלויות פיתוח גבוהות וסיכונים תפעוליים בשיגורים ופרויקטים מורכבים.",
+          "horizon": "ארוך",
+          "how_to_play": "חשיפה מתונה דרך ETF ייעודי (UFO), תוך הימנעות מהשקעה במניות בודדות ברמת סיכון גבוהה.",
+          "picks": [],
+          "stats": {
+            "m1": 12.8,
+            "m3": -4.5,
+            "rel3": -0.8,
+            "from_52w_high": -38.6
+          }
+        },
+        {
+          "name": "אורניום ואנרגיה גרעינית (מתאושש)",
+          "etfs": [
+            "URA"
+          ],
+          "stage": "מוקדם",
+          "explain": "חברות כרייה ואספקה של אורניום המשמש כדלק לתחנות כוח גרעיניות. המעבר האנרגטי ודרישות החשמל של מרכזי נתונים מאיצים את הביקוש לפתרון זה.",
+          "why_now": "מגמת התהפכות: לאחר צניחה של 24.9%- ב-3 חודשים, הקרן מראה התאוששות חודשית של 11.3% ותאוצה חזקה של 29.4.",
+          "risk": "רגישות גבוהה לאירועים בטיחותיים ולשינויים במדיניות האנרגיה הממשלתית.",
+          "horizon": "בינוני",
+          "how_to_play": "בניית פוזיציה הדרגתית בקרן URA לטווח בינוני-ארוך תוך מוכנות לתנודות מחיר.",
+          "picks": [],
+          "stats": {
+            "m1": 11.3,
+            "m3": -24.9,
+            "rel3": -21.2,
+            "from_52w_high": -50.3
+          }
+        },
+        {
+          "name": "תשתיות ושירותי אנרגיה (LNG)",
+          "etfs": [
+            "XLE",
+            "OIH"
+          ],
+          "stage": "באמצע",
+          "explain": "חברות המפיקות, מנזילות ומספקות שירותים לתעשיית הנפט והגז הטבעי. מגזר זה מספק מענה רציף לצורכי האנרגיה העולמיים ולביטחון האנרגטי.",
+          "why_now": "תשואה שבועית חזקה (XLE +6.5%, OIH +6.2%) ותאוצה של 13.8 ב-OIH, בתמיכת עסקת ענק לייצוא גז טבעי נוזלי (LNG) מארה\"ב לאירופה בהיקף 45 מיליארד דולר.",
+          "risk": "תנודתיות במחירי הנפט והגז הגלובליים וסיכוני האטה כלכלית.",
+          "horizon": "בינוני",
+          "how_to_play": "השקעה בקרנות הסל XLE או OIH לניצול תזרים המזומנים הצפוי מחוזי אספקה ארוכי טווח.",
+          "picks": [
+            {
+              "ticker": "WMB",
+              "name": "Williams Cos Inc",
+              "type": "stock",
+              "price": 74.81,
+              "d1": 1.3,
+              "w1": 6.3,
+              "m1": 14.2,
+              "from_52w_high": -3.7,
+              "thesis": "עסקת ענק לייצוא LNG אמריקאי לאירופה בהיקף של 45 מיליארד דולר מבטיחה תזרימי מזומנים חזקים לחברות התשתיות וההולכה. WMB נהנית ממומנטום חיובי ברור ומדודה מעל ממוצע 50.",
+              "horizon": "ארוך",
+              "conviction": "גבוהה",
+              "risk": "ירידה פתאומית במחירי הגז הטבעי העולמיים.",
+              "buy_below": 75.0,
+              "target": 84.0,
+              "stop": 69.0
+            }
+          ],
+          "stats": {
+            "m1": 3.4,
+            "m3": 0.7,
+            "rel3": 4.4,
+            "from_52w_high": -10.7
+          }
+        }
+      ]
+    }
+  },
+  "market": {
+    "TSM": {
+      "price": 348.11,
+      "day": -0.5,
+      "week": -2.5
+    },
+    "INTC": {
+      "price": 57.07,
+      "day": -1.6,
+      "week": -2.6
+    },
+    "BABA": {
+      "price": 85.29,
+      "day": 0.2,
+      "week": 2.0
+    },
+    "NVDA": {
+      "price": 141.83,
+      "day": 0.7,
+      "week": 2.9
+    },
+    "LNG": {
+      "price": 314.6,
+      "day": 1.7,
+      "week": 2.9
+    },
+    "EQT": {
+      "price": 48.75,
+      "day": 1.1,
+      "week": 6.6
+    },
+    "DLEKG.TA": {
+      "price": 8217.0,
+      "day": -1.0,
+      "week": 4.5
+    },
+    "CRWD": {
+      "price": 259.64,
+      "day": 1.0,
+      "week": 7.7
+    },
+    "CHKP": {
+      "price": 185.56,
+      "day": 0.3,
+      "week": 11.2
+    },
+    "NAVI": {
+      "price": 6.24,
+      "day": 0.8,
+      "week": 14.9
+    },
+    "MP": {
+      "price": 41.56,
+      "day": 3.7,
+      "week": 25.2
+    },
+    "LMT": {
+      "price": 624.79,
+      "day": 0.7,
+      "week": 7.2
+    },
+    "TM": {
+      "price": 221.43,
+      "day": -0.3,
+      "week": 9.4
+    },
+    "ESLT.TA": {
+      "price": 274700.0,
+      "day": -0.5,
+      "week": 0.7
+    },
+    "RTX": {
+      "price": 211.38,
+      "day": 1.0,
+      "week": 7.5
+    },
+    "LHA.DE": {
+      "price": 8.93,
+      "day": 1.8,
+      "week": 0.8
+    },
+    "^GSPC": {
+      "price": 7430.93,
+      "day": 0.7,
+      "week": 3.3
+    },
+    "^IXIC": {
+      "price": 25187.15,
+      "day": 0.6,
+      "week": 3.1
+    },
+    "^TA125.TA": {
+      "price": 4144.8,
+      "day": -0.5,
+      "week": -0.5
+    },
+    "GC=F": {
+      "price": 3646.7,
+      "day": 0.8,
+      "week": -2.4
+    },
+    "CL=F": {
+      "price": 80.93,
+      "day": -0.4,
+      "week": -0.7
+    },
+    "PLTR": {
+      "price": 208.16,
+      "day": 0.2,
+      "week": 6.9
+    },
+    "ELAL.TA": {
+      "price": 2060.0,
+      "day": -1.2,
+      "week": -3.2
+    }
+  }
+}
